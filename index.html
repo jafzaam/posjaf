@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POSPOS | ระบบบริหารจัดการหน้าร้าน POS ครบวงจร</title>
+  <meta name="description" content="POSPOS ระบบ POS สำหรับร้านค้าปลีกส่ง ร้านอาหาร ร้านกาแฟ บริหารสต็อก ยอดขาย พิมพ์ใบเสร็จ รองรับทุกอุปกรณ์">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Animated Background -->
+<div class="bg-orbs"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
+<div class="particles" id="particles"></div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="#" class="nav-logo text-gradient">POS<span>POS</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">ฟีเจอร์</a></li>
+      <li><a href="#showcase">ระบบ</a></li>
+      <li><a href="#pricing">แพ็กเกจ</a></li>
+      <li><a href="#testimonials">รีวิว</a></li>
+      <li><a href="#contact">ติดต่อ</a></li>
+    </ul>
+    <button class="nav-cta" onclick="window.open('#','_blank')"><span>สมัครใช้ฟรี</span></button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">🚀 ระบบ POS อันดับ 1 ของไทย</div>
+      <h1>ระบบบริหารจัดการ<br><span class="text-gradient">หน้าร้าน POSPOS</span></h1>
+      <p>ตอบโจทย์ทุกธุรกิจ สะดวกครบ จบในที่เดียว ร้านค้ากว่า 10,000 ร้านไว้วางใจ รองรับทุกอุปกรณ์ ทุกแพลตฟอร์ม</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">สมัครใช้ฟรี! →</a>
+        <a href="#features" class="btn-secondary">▶ ดูรายละเอียด</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-glow"></div>
+      <img src="assets/hero-device.png" alt="POSPOS Dashboard" class="hero-image">
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats reveal" id="stats">
+  <div class="container">
+    <div class="stat-item">
+      <div class="stat-number" data-target="10000">0</div>
+      <div class="stat-label">ร้านค้าที่ไว้วางใจ</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="99">0</div>
+      <div class="stat-label">% ความพึงพอใจ</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="50">0</div>
+      <div class="stat-label">ฟีเจอร์ครบครัน</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="24">0</div>
+      <div class="stat-label">ชม. บริการ/วัน</div>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="section-pad" id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="badge">✨ ฟีเจอร์</span>
+      <h2>ครอบคลุม<span class="text-gradient">ทุกฟีเจอร์</span></h2>
+      <p>ระบบ POS ที่ออกแบบมาให้ใช้งานง่าย สะดวก รวดเร็ว ตอบโจทย์ทุกธุรกิจ</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal" style="transition-delay:0.1s">
+        <div class="feature-icon">🛒</div>
+        <h3>ระบบขายหน้าร้าน</h3>
+        <p>ขายสินค้า สแกนบาร์โค้ด แสดงภาพสินค้าและราคา พักการขาย เปลี่ยนกะการขาย</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.2s">
+        <div class="feature-icon">🍽️</div>
+        <h3>ระบบร้านอาหาร</h3>
+        <p>จัดการโต๊ะอาหาร รับออเดอร์ ส่งออเดอร์ไปห้องครัว E-Menu และระบบท็อปปิ้ง</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.3s">
+        <div class="feature-icon">📊</div>
+        <h3>รายงานอัจฉริยะ</h3>
+        <p>รายงานยอดขาย กำไร สต็อก วิเคราะห์ข้อมูลเพื่อวางแผนการตลาดได้ง่าย</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.4s">
+        <div class="feature-icon">☁️</div>
+        <h3>ใช้งานบนคลาวด์</h3>
+        <p>ตรวจสอบข้อมูลร้านได้ทุกที่ทุกเวลา ข้อมูลปลอดภัย สำรองอัตโนมัติ</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.5s">
+        <div class="feature-icon">👥</div>
+        <h3>ระบบสมาชิก CRM</h3>
+        <p>สร้างฐานลูกค้าประจำ สะสมแต้ม โปรโมชั่น LINE CRM เชื่อมต่อทุกช่องทาง</p>
+      </div>
+      <div class="feature-card reveal" style="transition-delay:0.6s">
+        <div class="feature-icon">🧾</div>
+        <h3>e-Tax Invoice</h3>
+        <p>ออกใบกำกับภาษีอิเล็กทรอนิกส์ รองรับ e-Tax timestamp by ETDA</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Showcase -->
+<section class="showcase section-pad" id="showcase">
+  <div class="container">
+    <div class="reveal-left">
+      <img src="assets/restaurant-scene.png" alt="ร้านอาหาร POS" class="showcase-img">
+    </div>
+    <div class="showcase-text reveal-right">
+      <span class="badge" style="display:inline-block;background:rgba(108,58,237,0.15);border:1px solid rgba(108,58,237,0.3);padding:6px 18px;border-radius:50px;font-size:0.8rem;color:#8B5CF6;margin-bottom:16px;">🏪 ตอบโจทย์ทุกธุรกิจ</span>
+      <h2>ระบบ POS ที่<span class="text-gradient">ใช้งานง่ายสุดๆ</span></h2>
+      <p>ไม่ว่าจะเป็นร้านกาแฟ ร้านอาหาร ร้านค้าปลีก ร้านขายส่ง หรือร้านเสริมสวย POSPOS ตอบโจทย์ทุกธุรกิจ</p>
+      <ul class="check-list">
+        <li><span class="check">✓</span> รองรับทุกแพลตฟอร์ม iOS, Android, Windows</li>
+        <li><span class="check">✓</span> เชื่อมต่อ Shopee & Lazada</li>
+        <li><span class="check">✓</span> เครื่องรูดบัตร EDC KBank & KTC</li>
+        <li><span class="check">✓</span> QR Payment รับชำระเงินง่ายๆ</li>
+        <li><span class="check">✓</span> ระบบ Kiosk Self-Service</li>
+      </ul>
+      <a href="#" class="btn-primary">เริ่มต้นใช้งาน →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="section-pad" id="pricing">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="badge">💎 แพ็กเกจ</span>
+      <h2>เลือกแพ็กเกจ<span class="text-gradient">ที่ใช่สำหรับคุณ</span></h2>
+      <p>เริ่มต้นใช้งานฟรี อัปเกรดได้ทุกเมื่อ</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card reveal" style="transition-delay:0.1s">
+        <div class="price-name">Starter</div>
+        <div class="price-amount text-gradient">ฟรี<span> / เดือน</span></div>
+        <ul class="price-features">
+          <li>1 สาขา</li>
+          <li>สินค้าไม่จำกัด</li>
+          <li>รายงานยอดขาย</li>
+          <li>พิมพ์ใบเสร็จ</li>
+        </ul>
+        <button class="price-btn">เริ่มต้นใช้งาน</button>
+      </div>
+      <div class="price-card popular reveal" style="transition-delay:0.2s">
+        <div class="price-name">Professional</div>
+        <div class="price-amount text-gradient-2">฿899<span> / เดือน</span></div>
+        <ul class="price-features">
+          <li>3 สาขา</li>
+          <li>ระบบสมาชิก CRM</li>
+          <li>รายงานขั้นสูง</li>
+          <li>e-Tax Invoice</li>
+          <li>ทีมซัพพอร์ต 24/7</li>
+        </ul>
+        <button class="price-btn">เลือกแพ็กเกจนี้</button>
+      </div>
+      <div class="price-card reveal" style="transition-delay:0.3s">
+        <div class="price-name">Enterprise</div>
+        <div class="price-amount text-gradient">฿1,999<span> / เดือน</span></div>
+        <ul class="price-features">
+          <li>ไม่จำกัดสาขา</li>
+          <li>API สำหรับนักพัฒนา</li>
+          <li>Dedicated Support</li>
+          <li>Custom Solutions</li>
+          <li>บริการ Onsite</li>
+        </ul>
+        <button class="price-btn">ติดต่อเรา</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section-pad" id="testimonials">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="badge">💬 รีวิว</span>
+      <h2>ลูกค้า<span class="text-gradient">ไว้วางใจเรา</span></h2>
+      <p>ร้านค้ากว่า 10,000 ร้านทั่วประเทศ</p>
+    </div>
+  </div>
+  <div class="testimonials-track">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"ใช้ POSPOS มาปีกว่า ระบบเสถียรมาก ทีมซัพพอร์ตตอบเร็ว แก้ปัญหาได้ทุกเรื่อง ชอบฟีเจอร์รายงานยอดขาย ดูง่ายมาก"</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">ก</div>
+        <div><div class="testimonial-name">คุณกมล</div><div class="testimonial-role">ร้านกาแฟ The Brew</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"เปลี่ยนมาใช้ POSPOS แล้วชีวิตง่ายขึ้นมาก ระบบจัดการสต็อกดีมาก ลดปัญหาสินค้าหายได้เยอะ คุ้มค่ามากครับ"</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">ส</div>
+        <div><div class="testimonial-name">คุณสมชาย</div><div class="testimonial-role">ร้านค้าปลีก SmartShop</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"ระบบร้านอาหารของ POSPOS ดีมากค่ะ จัดการโต๊ะ ส่งออเดอร์ครัว ทุกอย่างเชื่อมกันหมด ลูกค้าชมว่าบริการไวขึ้น"</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">น</div>
+        <div><div class="testimonial-name">คุณนภา</div><div class="testimonial-role">ร้านอาหาร ครัวคุณนภา</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"ใช้ POS หลายระบบมาแล้ว POSPOS ดีที่สุดครับ ใช้งานง่าย ราคาไม่แพง ฟีเจอร์ครบ แนะนำเพื่อนไปหลายร้าน"</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">พ</div>
+        <div><div class="testimonial-name">คุณพิชัย</div><div class="testimonial-role">ร้านขายส่ง พิชัยมาร์ท</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"ร้านชานมไข่มุกเราใช้ POSPOS ระบบท็อปปิ้งดีมาก ลูกค้าสั่งได้สะดวก ออเดอร์ไม่เคยผิดเลยค่ะ"</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">อ</div>
+        <div><div class="testimonial-name">คุณอรอนงค์</div><div class="testimonial-role">ร้านชานม BubbleTea</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"ระบบ e-Tax Invoice ช่วยเราประหยัดเวลามาก ไม่ต้องทำเอกสารเอง ออกใบกำกับภาษีได้ทันที สะดวกมากครับ"</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">ธ</div>
+        <div><div class="testimonial-name">คุณธีรศักดิ์</div><div class="testimonial-role">ร้านวัสดุก่อสร้าง</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="container">
+    <div class="cta-box reveal">
+      <h2>พร้อมเริ่มต้นใช้<span class="text-gradient"> POSPOS</span> แล้วหรือยัง?</h2>
+      <p>สมัครทดลองใช้ฟรีวันนี้ ไม่ต้องใช้บัตรเครดิต เริ่มต้นได้ทันที!</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">สมัครใช้ฟรี! →</a>
+        <a href="#" class="btn-secondary">📞 ติดต่อเรา</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo text-gradient" style="font-size:1.8rem;font-weight:900;text-decoration:none;">POS<span style="color:#06B6D4">POS</span></a>
+        <p>ระบบบริหารจัดการหน้าร้าน POS ครบวงจร สำหรับร้านค้าปลีกส่ง ร้านอาหาร ร้านกาแฟ รองรับทุกอุปกรณ์</p>
+      </div>
+      <div>
+        <h4>สินค้า</h4>
+        <ul class="footer-links">
+          <li><a href="#">โปรแกรม POS</a></li>
+          <li><a href="#">อุปกรณ์</a></li>
+          <li><a href="#">โปรโมชั่น</a></li>
+          <li><a href="#">ดาวน์โหลด</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>คู่มือ</h4>
+        <ul class="footer-links">
+          <li><a href="#">วิดีโอ</a></li>
+          <li><a href="#">บทความ</a></li>
+          <li><a href="#">e-Tax</a></li>
+          <li><a href="#">นักพัฒนา API</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>เกี่ยวกับเรา</h4>
+        <ul class="footer-links">
+          <li><a href="#">ติดต่อเรา</a></li>
+          <li><a href="#">ข่าวสาร</a></li>
+          <li><a href="#">พาร์ทเนอร์</a></li>
+          <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 POSPOS. สงวนลิขสิทธิ์ทุกประการ</div>
+  </div>
+</footer>
+
+<script>
+// Particles
+(function(){
+  const c=document.getElementById('particles');
+  for(let i=0;i<40;i++){
+    const p=document.createElement('div');
+    p.className='particle';
+    p.style.left=Math.random()*100+'%';
+    p.style.animationDuration=(8+Math.random()*12)+'s';
+    p.style.animationDelay=Math.random()*10+'s';
+    p.style.width=p.style.height=(1+Math.random()*3)+'px';
+    c.appendChild(p);
+  }
+})();
+
+// Navbar scroll
+window.addEventListener('scroll',function(){
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50);
+});
+
+// Hamburger
+document.getElementById('hamburger').addEventListener('click',function(){
+  document.getElementById('navLinks').classList.toggle('active');
+});
+
+// Scroll reveal
+const obs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});
+},{threshold:0.15});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(function(el){obs.observe(el);});
+
+// Counter animation
+let counted=false;
+const statsObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting&&!counted){
+      counted=true;
+      document.querySelectorAll('.stat-number').forEach(function(el){
+        const t=+el.dataset.target;
+        let c=0;const inc=t/60;
+        const timer=setInterval(function(){
+          c+=inc;
+          if(c>=t){c=t;clearInterval(timer);}
+          el.textContent=Math.floor(c).toLocaleString()+'+';
+        },30);
+      });
+    }
+  });
+},{threshold:0.5});
+statsObs.observe(document.getElementById('stats'));
+
+// Smooth scroll for nav links
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    const t=document.querySelector(this.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});
+    document.getElementById('navLinks').classList.remove('active');}
+  });
+});
+</script>
+</body>
+</html>
